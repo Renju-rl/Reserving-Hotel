@@ -1,0 +1,4 @@
+.env
+hotel.db
+food/
+__pycache__/
